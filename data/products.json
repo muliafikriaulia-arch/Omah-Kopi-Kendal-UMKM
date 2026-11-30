@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kopi-robusta-kendal",
+    "name": "Kopi Robusta Kendal",
+    "category": "Kopi Lokal",
+    "price": 22000,
+    "stock": 0,
+    "featured": false,
+    "description": "Kopi dengan cita rasa khas Robusta Kendal."
+  },  
+  {
+    "id": "kopi-tubruk-signature",
+    "name": "Kopi Tubruk Signature",
+    "category": "Kopi Tradisional",
+    "price": 18000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi tubruk dengan cita rasa khas Omah Kopi Kendal."
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Kopi Dingin",
+    "price": 22000,
+    "stock": 4,
+    "featured": true,
+    "description": "Cold brew dengan tambahan rasa gula aren."
+  },
+  {
+    "id": "kopi-arabica-kendal",
+    "name": "Kopi Arabica Kendal",
+    "category": "Kopi Arabica",
+    "price": 20000,
+    "stock": 8,
+    "featured": false,
+    "description": "Kopi dengan cita rasa khas Arabica Kendal."
+  },
+  {
+    "id": "paket-bundling-duo-kopi",
+    "name": "Paket Bundling Duo Kopi",
+    "category": "Bundling",
+    "price": 35000,
+    "stock": 10,
+    "featured": false,
+    "description": "Paket hemat: Kopi Tubruk Signature + Kopi Arabica Kendal."
+  },
+  {
+    "id": "paket-bundling-segar-kendal",
+    "name": "Paket Bundling Segar Kendal",
+    "category": "Bundling",
+    "price": 38000,
+    "stock": 3,
+    "featured": false,
+    "description": "Paket hemat: Cold Brew Aren + Kopi Arabica Kendal."
+  }
+]

@@ -29,7 +29,6 @@ body {
 }
 
 h1 {
-    font-size: 1.75rem;
     line-height: 1.1;
 }
 
@@ -46,11 +45,6 @@ h3 {
 p {
     font-size: 1rem;
     line-height: 1.6;
-}
-
-ul {
-    font-size: 0.95rem;
-    line-height: 1.5;
 }
 
 .page {
@@ -92,13 +86,6 @@ ul {
     letter-spacing: 0.14cm;
     text-transform: uppercase;
     color: var(--color-muted);
-}
-
-.product {
-  padding: var(--space-3);
-  background-color: var(--color-surface);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
 }
 
 button {
@@ -260,14 +247,6 @@ button:focus-visible {
     gap: 24px;
 }
 
-.profil-container .profile-image {
-    width: 260px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 16px;
-    flex-shrink: 0;
-}
-
 .profil-container p {
     margin: 0;
     line-height: 1.7;
@@ -277,11 +256,6 @@ button:focus-visible {
     .profil-container {
         flex-direction: column;
         align-items: flex-start;
-    }
-
-    .profil-container .profile-image {
-        width: 100%;
-        height: auto;
     }
 }
 .tentang-section {
@@ -432,10 +406,6 @@ tbody th {
     line-height: 1.5;
 }
 
-.media-section {
-    margin-top: 32px;
-}
-
 .media-section audio {
     width: 100%;
     max-width: 600px;
@@ -466,32 +436,6 @@ tbody th {
 #contactForm {
   max-width: 700px;
   margin: 20px auto;
-}
-
-#contactForm label {
-  display: block;
-  margin-top: 12px;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
-
-#contactForm input,
-#contactForm select,
-#contactForm textarea {
-  width: 100%;
-  padding: 10px;
-  box-sizing: border-box;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  font-family: inherit;
-  font-size: 16px;
-}
-
-#contactForm fieldset {
-  margin-top: 15px;
-  padding: 15px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
 }
 
 
@@ -568,22 +512,6 @@ tbody th {
     outline-offset: 3px;
 }
 
-#preview {
-    margin-top: 24px;
-    padding: 20px;
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 16px;
-    line-height: 1.7;
-    white-space: pre-wrap;
-    font-family: Arial, sans-serif;
-}
-
-#preview-title {
-    margin-top: 28px;
-    margin-bottom: 10px;
-}
-
 #preview-title {
     margin-top: 28px;
     margin-bottom: 10px;
@@ -607,13 +535,8 @@ tbody th {
 }
 
 .product-card {
-    position: relative;
     display: flex;
     flex-direction: column;
-    padding: max(1rem, 1.25vw);
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
 }
 
 .product-badge {
@@ -644,15 +567,6 @@ tbody th {
     font-weight: 700;
     text-decoration: none;
     transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.card-actions a.button {
-    color: var(--color-surface);
-    background-color: var(--color-primary);
-}
-
-.card-actions a.button:hover {
-    background-color: var(--color-primary-strong);
 }
 
 .card-actions a:not(.button) {
@@ -747,34 +661,6 @@ img {
     padding-inline: clamp(1rem, 3vw, 2rem);
 }
 
-.product-card {
-  padding: 1rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-}
-
-.product-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: var(--radius-sm);
-}
-
-.js-product-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 1.25rem;
-}
-
-.js-product-card {
-  padding: 1.25rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  background: var(--color-surface);
-}
-
 .js-product-card h3 {
   margin-top: 0;
 }
@@ -817,12 +703,6 @@ img {
   .site-nav a { width:100%; padding:10px 12px; }
 }
 @media (min-width:42.001rem) { .site-nav { display:flex !important; } .menu-toggle { display:none !important; } }
-
-.produk-status {
-  margin-block: 0.5rem 0;
-  font-weight: 700;
-  color: var(--color-primary-strong);
-}
 
 .filter-bar {
   display: flex;
@@ -902,17 +782,12 @@ img {
   display: none;
 }
 
-.restore-button {
-  margin: 0 0 1.25rem;
-}
-
 .js-product-card .bundle-note {
   margin-block: 0 0.25rem;
   font-size: 0.9rem;
   font-style: italic;
 }
 
-/* P12 - Validasi form, status, dan panel preferensi */
 .field-error {
   margin: 0;
   color: #b91c1c;
@@ -991,4 +866,73 @@ img {
 
 .preference-actions button {
   margin-top: 0;
+}
+
+.catalog-status {
+  margin-block: 0.5rem 0;
+  font-weight: 700;
+}
+
+.catalog-status.loading {
+  color: #92400e;
+}
+
+.catalog-status.success {
+  color: #166534;
+}
+
+.catalog-status.error {
+  color: #b91c1c;
+}
+
+.kartu-produk h3 {
+  margin-bottom: 0;
+}
+
+.kartu-harga {
+  margin-block: 0.5rem 0;
+  font-weight: 700;
+}
+
+.kartu-label-favorit {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  padding: 0.25rem var(--space-2);
+  border-radius: 999px;
+  background: #fef3c7;
+  color: var(--color-primary-strong);
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+/* ===== Bentuk semua kartu produk disamakan ===== */
+.js-product-grid,
+.kartu-produk-grid,
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.js-product-card,
+.kartu-produk,
+.product-card {
+  position: relative;
+  min-height: 380px;
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.kartu-produk img,
+.product-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
 }
