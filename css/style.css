@@ -936,3 +936,76 @@ img {
   object-fit: cover;
   border-radius: var(--radius-sm);
 }
+
+/* =====================================================================
+   css/bootstrap-integration.css
+   Penyesuaian Bootstrap 5 untuk proyek Omah Kopi Kendal (P14).
+   Urutan muat (produk.html):
+     1. bootstrap.min.css   (framework)
+     2. css/style.css       (identitas brand dan CSS P05-P13)
+     3. css/bootstrap-integration.css (file ini: penimpaan terarah)
+   ===================================================================== */
+
+/* ===== Integrasi Bootstrap 5 (P14) =====
+   Urutan: Bootstrap CSS dimuat dulu, lalu file ini menimpa seperlunya
+   agar identitas brand UMKM tetap terlihat. */
+
+/* 1. Samakan token Bootstrap dengan warna brand (utility text-primary, bg-primary, dll.) */
+:root {
+    --bs-primary: var(--color-primary);
+    --bs-primary-rgb: 47, 111, 78;
+}
+
+/* 2. Tombol Bootstrap memakai warna brand. Varian Bootstrap menyimpan warnanya
+      di dalam class (.btn-primary), sehingga perlu ditimpa di sini. */
+.btn-primary {
+    --bs-btn-bg: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-hover-bg: var(--color-primary-strong);
+    --bs-btn-hover-border-color: var(--color-primary-strong);
+    --bs-btn-active-bg: var(--color-primary-strong);
+    --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-hover-bg: var(--color-primary);
+    --bs-btn-hover-border-color: var(--color-primary);
+    --bs-btn-active-bg: var(--color-primary-strong);
+    --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+/* 3. Reboot Bootstrap memindahkan <caption> ke bawah tabel; kembalikan ke atas
+      agar sesuai desain tabel proyek. */
+caption {
+    caption-side: top;
+    color: var(--color-text);
+}
+
+/* 4. Accordion FAQ mengikuti palet proyek */
+.accordion {
+    --bs-accordion-border-color: var(--color-border);
+    --bs-accordion-active-color: var(--color-primary-strong);
+    --bs-accordion-active-bg: var(--color-surface);
+    --bs-accordion-btn-focus-border-color: var(--color-focus);
+}
+
+/* 5. Kartu katalog produk (halaman produk.html) memakai card Bootstrap.
+      Padding dan tinggi minimum lama dihapus karena .card-body sudah mengatur ruang. */
+.catalog-section .js-product-card {
+    min-height: 0;
+    padding: 0;
+}
+
+.catalog-card .card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* 6. Grid katalog memakai .row Bootstrap (flex + gutter), bukan grid dari style.css */
+.catalog-section .js-product-grid {
+    display: flex;
+    grid-template-columns: none;
+    gap: 0;
+}

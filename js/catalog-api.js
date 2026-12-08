@@ -1,4 +1,3 @@
-
 const DATA_URL = "data/products.json";
 const catalogStatus = document.querySelector("#catalog-status");
 const produkGrid = document.querySelector("#produk-dinamis");
@@ -38,10 +37,18 @@ function setStatus(state, message) {
 }
 
 function createProductCard(product) {
-  const card = document.createElement("article");
-  card.classList.add("js-product-card", "product-card");
+  // Bootstrap grid: wrapper kolom responsif, lalu card di dalamnya.
+  const column = document.createElement("article");
+  column.classList.add("col-md-6", "col-lg-4");
+
+  const card = document.createElement("div");
+  card.classList.add("js-product-card", "card", "h-100", "shadow-sm");
+
+  const body = document.createElement("div");
+  body.classList.add("card-body", "d-flex", "flex-column", "gap-2");
 
   const title = document.createElement("h3");
+  title.classList.add("h5", "card-title");
   title.textContent = product.name;
 
   const category = document.createElement("p");
@@ -49,6 +56,7 @@ function createProductCard(product) {
   category.textContent = product.category;
 
   const description = document.createElement("p");
+  description.classList.add("card-text");
   description.textContent = product.description;
 
   const price = document.createElement("p");
@@ -57,11 +65,13 @@ function createProductCard(product) {
 
   const stock = document.createElement("span");
   const status = statusStok(product.stock);
-  stock.classList.add("stock-badge", status.className);
+  stock.classList.add("stock-badge", "align-self-start", status.className);
   stock.textContent = status.label;
 
-  card.append(title, category, description, price, stock);
-  return card;
+  body.append(title, category, description, price, stock);
+  card.append(body);
+  column.append(card);
+  return column;
 }
 
 function createEmptyState() {
