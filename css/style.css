@@ -2,7 +2,7 @@
     --color-primary: #2f6f4e;
     --color-primary-strong: #1f5138;
     --color-text: #1f2a24;
-    --color-muted: #60a5fa;
+    --color-muted: #4b5a52;
     --color-surface: #fffdf8;
     --color-border: #d8ddd7;
     --color-focus: #1d4ed8;
@@ -90,7 +90,7 @@ p {
 
 button {
     padding: 12px 18px;
-    color: var(--color-text);
+    color: var(--color-surface);
     font-weight: 700;
     cursor: pointer;
     background-color: var(--color-primary);
@@ -986,4 +986,8 @@ caption {
     display: flex;
     grid-template-columns: none;
     gap: 0;
+}
+
+.hero .eyebrow {
+    color: var(--color-surface);
 }
